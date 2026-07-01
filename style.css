@@ -1,0 +1,210 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #faf7ff;
+  color: #1e1033;
+  line-height: 1.6;
+}
+
+/* ===== LINKS ===== */
+a {
+  color: #7c3aed;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== CABEÇALHO ===== */
+header {
+  background: #3b1f6b;
+  color: #ffffff;
+  text-align: center;
+  padding: 48px 20px;
+}
+
+header img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid #ffffff;
+  margin-bottom: 16px;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #ddd0f7;
+  font-size: 1.1rem;
+}
+
+/* ===== MENU ===== */
+nav {
+  background: #2a1050;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 14px 16px;
+}
+
+nav a {
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ===== SEÇÕES ===== */
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 32px;
+  margin: 32px 0;
+  box-shadow: 0 2px 10px rgba(60, 20, 100, 0.07);
+}
+
+section h2 {
+  color: #3b1f6b;
+  font-size: 1.4rem;
+  border-left: 4px solid #7c3aed;
+  padding-left: 12px;
+  margin-bottom: 16px;
+}
+
+section p {
+  margin-bottom: 8px;
+}
+
+/* ===== HABILIDADES ===== */
+ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+ul li {
+  background: #f0ebff;
+  color: #3b1f6b;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+/* ===== PROJETOS ===== */
+.grade-projetos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+article {
+  flex: 1 1 250px;
+  background: #faf7ff;
+  border: 1px solid #d8c9f7;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+article h3 {
+  color: #7c3aed;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+/* ===== ASIDE ===== */
+aside {
+  background: #ede6ff;
+  border: 1px dashed #b89ee8;
+  border-radius: 12px;
+  padding: 32px;
+  max-width: 800px;
+  margin: 0 auto 32px;
+}
+
+aside h2 {
+  color: #3b1f6b;
+  font-size: 1.4rem;
+  border-left: 4px solid #7c3aed;
+  padding-left: 12px;
+  margin-bottom: 16px;
+}
+
+aside p {
+  margin-bottom: 8px;
+}
+
+aside a {
+  color: #7c3aed;
+  font-weight: bold;
+}
+
+/* ===== RODAPÉ ===== */
+footer {
+  background: #3b1f6b;
+  color: #ddd0f7;
+  text-align: center;
+  padding: 24px 20px;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+footer p {
+  margin-bottom: 6px;
+}
+
+footer a {
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media screen and (max-width: 600px) {
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  header img {
+    width: 90px;
+    height: 90px;
+  }
+
+  nav a {
+    font-size: 0.85rem;
+    padding: 6px 10px;
+  }
+
+  section, aside {
+    padding: 20px;
+    margin: 20px 0;
+  }
+
+  .grade-projetos {
+    flex-direction: column;
+  }
+}
